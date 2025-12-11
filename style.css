@@ -1,0 +1,194 @@
+/* Paleta de Colores Modernos en Tonos Morados */
+:root {
+    --primary-color: #6a0dad;      /* Morado intenso */
+    --secondary-color: #9b30ff;    /* Morado vibrante */
+    --accent-color: #b580ff;       /* Lavanda brillante */
+    --bg-color: #f5e8ff;           /* Lavanda suave */
+    --text-color: #2a0934;         /* Morado profundo */
+    --card-bg: #ffffff;
+    --soft-shadow: rgba(106, 13, 173, 0.15);
+    --strong-shadow: rgba(106, 13, 173, 0.25);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+}
+
+/* HEADER MODERNO */
+.main-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 2.8em 0;
+    text-align: center;
+    box-shadow: 0 8px 25px var(--soft-shadow);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.main-header h1 {
+    font-size: 3em;
+    margin: 0;
+    font-weight: 800;
+}
+
+.main-header p {
+    margin-top: 12px;
+    font-size: 1.3em;
+    opacity: 0.9;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.main-nav ul li a {
+    padding: 12px 28px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 30px;
+    transition: all 0.35s ease;
+    backdrop-filter: blur(6px);
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+    background: white;
+    color: var(--primary-color);
+    box-shadow: 0 6px 15px var(--soft-shadow);
+}
+
+/* CONTENEDOR GENERAL */
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-size: 2.7em;
+    text-transform: uppercase;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 35px;
+    letter-spacing: 1.2px;
+}
+
+/* CARDS MODERNAS */
+.card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px var(--soft-shadow);
+    margin-bottom: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px var(--strong-shadow);
+}
+
+/* PROYECTOS MODERNOS */
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 40px;
+}
+
+.project-item {
+    border: 1px solid var(--accent-color);
+    padding: 28px;
+    border-radius: 18px;
+    transition: all 0.3s ease;
+    background: white;
+    box-shadow: 0 8px 18px var(--soft-shadow);
+}
+
+.project-item:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 16px 32px var(--strong-shadow);
+    border-color: var(--secondary-color);
+}
+
+.project-item a {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.project-item a:hover {
+    color: var(--secondary-color);
+}
+
+/* BOTONES MODERNOS */
+.button, button, .btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 20px var(--soft-shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.2s;
+    letter-spacing: 0.6px;
+}
+
+.button.secondary {
+    background: transparent;
+    color: var(--primary-color);
+    border: 1.5px solid rgba(106,13,173,0.12);
+    box-shadow: none;
+}
+
+.button.small {
+    padding: 8px 14px;
+    font-size: 0.9em;
+}
+
+.button:hover, button:hover, .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px var(--strong-shadow);
+    opacity: 0.98;
+}
+
+.button:active, button:active {
+    transform: translateY(-1px) scale(0.995);
+}
+
+.button.ghost {
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* FOOTER ELEGANTE */
+.main-footer {
+    text-align: center;
+    padding: 22px;
+    background: var(--primary-color);
+    color: white;
+    margin-top: 70px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    box-shadow: 0 -6px 14px var(--soft-shadow);
+    font-size: 1em;
+    letter-spacing: 0.6px;
+}
